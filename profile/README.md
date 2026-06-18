@@ -16,8 +16,8 @@ The EasyMem organization hosts a suite of header-only C libraries dedicated to s
 | Library | Description | Status |
 | :--- | :--- | :--- |
 | [**easy_memory**](https://github.com/EasyMem/easy_memory) | The core memory management system (Arena + LLRB Tree). | Stable |
+| [**easy_stack**](https://github.com/EasyMem/easy_stack) | LIFO stack allocator with an inverted bi-directional buffer and dynamic metadata scaling. | Stable |
 | **easy_bump** | Fast linear allocator for temporary data. | In Development |
-| **easy_stack** | LIFO allocator for scoped operations. | Planned |
 | **easy_slab** | Fixed-size block allocator with cache coloring. | Planned |
 
 ---
